@@ -1,0 +1,39 @@
+
+body{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.productCard{
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    
+}
+.productCard img{
+    width: 300px;
+}
+
+.productCard select{
+    width: 300px;
+    height: 50px;
+    text-align: center;
+    font-weight: bolder;
+    margin: 50px;
+}
+
+.productGrid{
+    display: flex;
+    flex-direction: row; 
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.colors:hover{
+    cursor: pointer;
+}   
+

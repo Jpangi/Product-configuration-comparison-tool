@@ -1,0 +1,258 @@
+{
+  "products": [
+    {
+      "id": "macbook-air-13-m4",
+      "name": "MacBook Air 13″",
+      "category": "macbook",
+      "tagline": "Lean. Mean. M4 machine.",
+      "description": "The world's most popular laptop is now supercharged by the M3 chip. Perfect for students, creators, and everyday users.",
+      "basePrice": 999,
+      "startingPrice": 999,
+      "images": {
+        "skyBlue": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-skyblue-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=M2RyY09CWXlTQUp1KzEveHR6VXNxcTQ1bzN1SitYTU83Mm9wbk1xa1lWNC9UNzNvY2N5NXJTTDQ2YkVYYmVXakJkRlpCNVhYU3AwTldRQldlSnpRa0lIV0Fmdk9rUlVsZ3hnNXZ3K3lEVlk",
+        "starlight": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-starlight-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=U3RnbTBEaGs0WGRSa05FY2NWZjZNVjVIeG1GZXZCc2xNMHRiT3dJVEsvMmxLeXRZUkZPU04xN0huck9BdWxkVXVUb3VPa2FUZVhQMFhDQnVBMWhwQXpJbUhxSE4yZ0tBY2hHU29QRjN6VXc",
+        "silver": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-silver-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=cCtGdk55eHp5QXJpcHVMMTl2dWZRYXRMSzFxakdDZHFiUkYyaDVGbE5SQnBXalhMVU5sWTJOK1MxYmlTTi9sTmdsbGZlRHV0Q3JlbHJxWXRlWjZpMmdvUkF5MUQ4Y0U3MGRPK3g4MlJsc3M",
+        "midnight": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-midnight-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=MWFRUnJZcWcrd0xyc0tIOUdIbnJlOHczdHAzblZaL0FESGR4bXVQbTV4enduUmtmZWhyRUFZaHRPR2w4Si80ak14MXJScFRZN3Y5OWZsRXVrN1k4cFJjVEh5WndaMEhPVUZ4bHVJY3JRYVU"
+      },
+      "defaultImage": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-skyblue-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=M2RyY09CWXlTQUp1KzEveHR6VXNxcTQ1bzN1SitYTU83Mm9wbk1xa1lWNC9UNzNvY2N5NXJTTDQ2YkVYYmVXakJkRlpCNVhYU3AwTldRQldlSnpRa0lIV0Fmdk9rUlVsZ3hnNXZ3K3lEVlk",
+      "availableColors": [
+        {
+          "id": "midnight",
+          "name": "Midnight",
+          "hex": "#2C2C3A",
+          "priceModifier": 0
+        },
+        {
+          "id": "starlight",
+          "name": "Starlight",
+          "hex": "#F5E6D3",
+          "priceModifier": 0
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "hex": "#E3E4E5",
+          "priceModifier": 0
+        },
+        {
+          "id": "skyBlue",
+          "name": "Sky Blue",
+          "hex": "#7D7D7D",
+          "priceModifier": 0
+        }
+      ],
+      "configurations": {
+        "chip": [
+          {
+            "id": "m4-10core",
+            "name": "m4",
+            "description": "10-core CPU, 10-core GPU",
+            "priceModifier": 0,
+            "isDefault": true
+          },
+          {
+            "id": "m4-10core-10gpu",
+            "name": "m4",
+            "description": "10-core CPU, 10-core GPU",
+            "priceModifier": 100,
+            "isDefault": false
+          }
+        ],
+        "memory": [
+          {
+            "id": "8gb",
+            "name": "8GB",
+            "description": "Unified Memory",
+            "priceModifier": 0,
+            "isDefault": true,
+            "compatibleChips": ["m4-10core", "m4-10core-10gpu"]
+          },
+          {
+            "id": "16gb",
+            "name": "16GB",
+            "description": "Unified Memory",
+            "priceModifier": 200,
+            "isDefault": false,
+            "compatibleChips": ["m4-10core", "m4-10core-10gpu"]
+          },
+          {
+            "id": "24gb",
+            "name": "24GB",
+            "description": "Unified Memory",
+            "priceModifier": 400,
+            "isDefault": false,
+            "compatibleChips": ["m4-10core", "m4-10core-10gpu"]
+          }
+        ],
+        "storage": [
+          {
+            "id": "256gb",
+            "name": "256GB",
+            "description": "SSD",
+            "priceModifier": 0,
+            "isDefault": true
+          },
+          {
+            "id": "512gb",
+            "name": "512GB",
+            "description": "SSD",
+            "priceModifier": 200,
+            "isDefault": false
+          },
+          {
+            "id": "1tb",
+            "name": "1TB",
+            "description": "SSD",
+            "priceModifier": 400,
+            "isDefault": false
+          },
+          {
+            "id": "2tb",
+            "name": "2TB",
+            "description": "SSD",
+            "priceModifier": 800,
+            "isDefault": false
+          }
+        ]
+      },
+      "specs": {
+        "display": "13.6-inch Liquid Retina display with True Tone",
+        "resolution": "2560 x 1664",
+        "brightness": "500 nits",
+        "battery": "Up to 18 hours",
+        "weight": "2.7 lbs (1.24 kg)",
+        "ports": "Two Thunderbolt 4 ports",
+        "camera": "12MP Center Stage camera",
+        "audio": "Four-speaker sound system",
+        "keyboard": "Backlit Magic Keyboard",
+        "wireless": "Wi-Fi 6E, Bluetooth 5.3"
+      },
+      "inStock": true,
+      "shippingTime": "In stock - Ships today"
+    },
+       {
+      "id": "macbook-air-15-m4",
+      "name": "MacBook Air 15″",
+      "category": "macbook",
+      "tagline": "Lean. Mean. M4 machine.",
+      "description": "The world's most popular laptop is now supercharged by the M3 chip. Perfect for students, creators, and everyday users.",
+      "basePrice": 1199,
+      "startingPrice": 1199,
+      "images": {
+        "skyBlue": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba15-skyblue-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=REV4NmZ6SUhUbzJzVXZrcXZ3UGg2NjQ1bzN1SitYTU83Mm9wbk1xa1lWNC9UNzNvY2N5NXJTTDQ2YkVYYmVXakJkRlpCNVhYU3AwTldRQldlSnpRa0JGbFFCaXFWTk5QRkxaWFZ6TExmVXM",
+        "starlight": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba15-starlight-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=TkljV1hUT21PWENUbGQ5c24rTjNVVjVIeG1GZXZCc2xNMHRiT3dJVEsvMmxLeXRZUkZPU04xN0huck9BdWxkVXVUb3VPa2FUZVhQMFhDQnVBMWhwQTQycVZWdDJ1bXJUZHF0ZUNaZW5WdFE",
+        "silver": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba15-silver-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=YmVzOXFnNklRUk9jbTVLMFNybEcyS3RMSzFxakdDZHFiUkYyaDVGbE5SQnBXalhMVU5sWTJOK1MxYmlTTi9sTmdsbGZlRHV0Q3JlbHJxWXRlWjZpMmtNQU41aUVDNXRLT1EweGFCRHB1Rkk",
+        "midnight": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba15-midnight-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=dUh3cXZ0dXFPVWlvS0EydFMzWWFVc3czdHAzblZaL0FESGR4bXVQbTV4enduUmtmZWhyRUFZaHRPR2w4Si80ak14MXJScFRZN3Y5OWZsRXVrN1k4cFdLWHAvWW4vZG1qQnJqWVZqMCsrWTA"
+      },
+      "defaultImage": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba15-skyblue-select-202503?wid=904&hei=840&fmt=jpeg&qlt=90&.v=REV4NmZ6SUhUbzJzVXZrcXZ3UGg2NjQ1bzN1SitYTU83Mm9wbk1xa1lWNC9UNzNvY2N5NXJTTDQ2YkVYYmVXakJkRlpCNVhYU3AwTldRQldlSnpRa0JGbFFCaXFWTk5QRkxaWFZ6TExmVXM",
+      "availableColors": [
+        {
+          "id": "midnight",
+          "name": "Midnight",
+          "hex": "#2C2C3A",
+          "priceModifier": 0
+        },
+        {
+          "id": "starlight",
+          "name": "Starlight",
+          "hex": "#F5E6D3",
+          "priceModifier": 0
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "hex": "#E3E4E5",
+          "priceModifier": 0
+        },
+        {
+          "id": "skyBlue",
+          "name": "Sky Blue",
+          "hex": "#7D7D7D",
+          "priceModifier": 0
+        }
+      ],
+      "configurations": {
+        "chip": [
+          {
+            "id": "m4-10core",
+            "name": "m4",
+            "description": "10-core CPU, 10-core GPU",
+            "priceModifier": 0,
+            "isDefault": true
+          },
+          {
+            "id": "m4-10core-10gpu",
+            "name": "m4",
+            "description": "10-core CPU, 10-core GPU",
+            "priceModifier": 100,
+            "isDefault": false
+          }
+        ],
+        "memory": [
+          {
+            "id": "16gb",
+            "name": "16GB",
+            "description": "Unified Memory",
+            "priceModifier": 0,
+            "isDefault": true,
+            "compatibleChips": ["m4-10core", "m4-10core-10gpu"]
+          },
+          {
+            "id": "24gb",
+            "name": "24GB",
+            "description": "Unified Memory",
+            "priceModifier": 200,
+            "isDefault": false,
+            "compatibleChips": ["m4-10core", "m4-10core-10gpu"]
+          },
+          {
+            "id": "32gb",
+            "name": "32GB",
+            "description": "Unified Memory",
+            "priceModifier": 400,
+            "isDefault": false,
+            "compatibleChips": ["m4-10core", "m4-10core-10gpu"]
+          }
+        ],
+        "storage": [
+          {
+            "id": "512gb",
+            "name": "512GB",
+            "description": "SSD",
+            "priceModifier": 0,
+            "isDefault": true
+          },
+          {
+            "id": "1tb",
+            "name": "1TB",
+            "description": "SSD",
+            "priceModifier": 200,
+            "isDefault": false
+          },
+          {
+            "id": "2tb",
+            "name": "2TB",
+            "description": "SSD",
+            "priceModifier": 400,
+            "isDefault": false
+          }
+        ]
+      },
+      "specs": {
+        "display": "15.3-inch Liquid Retina display with True Tone",
+        "resolution": "2560 x 1664",
+        "brightness": "500 nits",
+        "battery": "Up to 18 hours",
+        "weight": "2.7 lbs (1.24 kg)",
+        "ports": "Two Thunderbolt 4 ports",
+        "camera": "12MP Center Stage camera",
+        "audio": "Four-speaker sound system",
+        "keyboard": "Backlit Magic Keyboard",
+        "wireless": "Wi-Fi 6E, Bluetooth 5.3"
+      },
+      "inStock": true,
+      "shippingTime": "In stock - Ships today"
+    }
+    
+  ]
+}
